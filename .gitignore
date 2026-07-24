@@ -1,0 +1,14 @@
+# Generated workflow artifacts and reports
+artifacts/**/*.mat
+artifacts/**/*.json
+artifacts/**/*.csv
+results/**
+
+# Raw HMI recordings are intentionally kept outside version control.
+recordings/**/*.csv
+
+# Keep the handover folder structure visible in Git.
+!artifacts/**/.gitkeep
+!results/**/
+!results/**/.gitkeep
+!recordings/**/.gitkeep
